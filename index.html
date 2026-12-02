@@ -1491,6 +1491,7 @@
             display: none;
         }
     </style>
+    <link rel="stylesheet" href="editorial.css">
 </head>
 
 <body class="font-sans antialiased">
@@ -1573,15 +1574,9 @@
                     2026
                 </span>
 
-                <!-- Nav Links Column -->
-                <div class="flex flex-col gap-1 text-sm font-medium">
-                    <a href="#about" class="hover:opacity-60 transition-opacity duration-300 anim-fade-up"
-                        style="animation-delay: 1000ms;">Story</a>
-                    <a href="#projects" class="hover:opacity-60 transition-opacity duration-300 anim-fade-up"
-                        style="animation-delay: 1080ms;">Projects</a>
-                    <a href="#contact" class="hover:opacity-60 transition-opacity duration-300 anim-fade-up"
-                        style="animation-delay: 1160ms;">Message</a>
-                </div>
+                <nav class="editorial-nav anim-fade-up" aria-label="Main navigation" style="animation-delay:1000ms">
+                    <a href="#about">Story</a><a href="#projects">Work <span>↗</span></a><a href="#skills">Skills <span>↗</span></a><a href="#contact">Contact</a>
+                </nav>
 
                 <!-- Social Links Column -->
                 <div class="flex flex-col gap-1 text-sm font-medium">
@@ -1622,6 +1617,7 @@
                 <span>GenAI &amp; RAG Specialist</span>
             </div>
 
+            <nav class="hero-actions anim-fade-up" aria-label="Explore portfolio" style="animation-delay:1450ms"><a href="#projects">Selected work <span>↗</span></a><a href="#skills">Tech stack <span>↘</span></a></nav>
             <!-- Footer Right (Right-aligned) -->
             <div class="flex flex-col text-right font-medium anim-fade-up" style="animation-delay: 1550ms;">
                 <span class="opacity-70">A homage to</span>
@@ -1695,6 +1691,7 @@
 
     <!-- About Me Section -->
     <section id="about" class="w-full min-h-screen flex flex-col items-center justify-center relative overflow-hidden bg-[#0C0C0C] px-5 sm:px-8 md:px-10 py-20 font-kanit select-none">
+<div class="editorial-index"><span>01 / THE STORY</span><span>RAJAVARDHAN — 2026</span></div>
         
         <!-- Aceternity UI Background Lines Effect -->
         <svg class="absolute inset-0 w-full h-full pointer-events-none z-0 opacity-40" xmlns="http://www.w3.org/2000/svg"
@@ -1759,20 +1756,20 @@
                 <div class="fade-in-el w-full" data-delay="0.25" data-x="0" data-y="30" data-duration="0.7">
                     <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center max-w-3xl mx-auto mt-2">
                         <div class="bg-[#121215] border border-white/10 p-4 rounded-2xl shadow-lg hover:border-sky-400/50 transition-colors">
-                            <span class="block text-2xl sm:text-3xl font-black text-sky-400 font-kanit">5+</span>
-                            <span class="text-xs sm:text-sm text-slate-300 font-medium">Core Projects</span>
+                            <span class="block text-2xl sm:text-3xl font-black text-cream font-kanit">5+</span>
+                            <span class="text-xs sm:text-sm text-cream font-medium">Core Projects</span>
                         </div>
                         <div class="bg-[#121215] border border-white/10 p-4 rounded-2xl shadow-lg hover:border-amber-400/50 transition-colors">
-                            <span class="block text-2xl sm:text-3xl font-black text-amber-400 font-kanit">3+</span>
-                            <span class="text-xs sm:text-sm text-slate-300 font-medium">Hackathons</span>
+                            <span class="block text-2xl sm:text-3xl font-black text-cream font-kanit">3+</span>
+                            <span class="text-xs sm:text-sm text-cream font-medium">Hackathons</span>
                         </div>
                         <div class="bg-[#121215] border border-white/10 p-4 rounded-2xl shadow-lg hover:border-emerald-400/50 transition-colors">
-                            <span class="block text-2xl sm:text-3xl font-black text-emerald-400 font-kanit">B.Tech</span>
-                            <span class="text-xs sm:text-sm text-slate-300 font-medium">AI & ML Specialization</span>
+                            <span class="block text-2xl sm:text-3xl font-black text-cream font-kanit">B.Tech</span>
+                            <span class="text-xs sm:text-sm text-cream font-medium">AI & ML Specialization</span>
                         </div>
                         <div class="bg-[#121215] border border-white/10 p-4 rounded-2xl shadow-lg hover:border-purple-400/50 transition-colors">
-                            <span class="block text-2xl sm:text-3xl font-black text-purple-400 font-kanit">100%</span>
-                            <span class="text-xs sm:text-sm text-slate-300 font-medium">Passion & Drive</span>
+                            <span class="block text-2xl sm:text-3xl font-black text-cream font-kanit">100%</span>
+                            <span class="text-xs sm:text-sm text-cream font-medium">Passion & Drive</span>
                         </div>
                     </div>
                 </div>
@@ -1792,6 +1789,7 @@
 
     <!-- Experience & Education Section (Sci-Fi Neon HUD Theme) -->
     <section id="experience" class="py-16 sm:py-24 relative overflow-hidden bg-[#0C0C0C] text-white">
+<div class="editorial-index"><span>02 / THE JOURNEY</span><span>RAJAVARDHAN — 2026</span></div>
         <!-- Video Background (High Clarity & Visibility) -->
         <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-80 filter contrast-110 brightness-105 pointer-events-none">
             <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260423_084718_72a17915-4964-4059-afcd-22d59399b72e.mp4" type="video/mp4" />
@@ -1802,7 +1800,7 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
             <!-- Header Title Row -->
             <div class="mb-14 text-center sm:text-left">
-                <div class="flex items-center justify-center sm:justify-start gap-2.5 text-sky-400 font-mono text-xs uppercase tracking-widest mb-1.5">
+                <div class="flex items-center justify-center sm:justify-start gap-2.5 text-cream font-mono text-xs uppercase tracking-widest mb-1.5">
                     <span>CAREER JOURNEY</span>
                     <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>
                     <span class="w-1.5 h-1.5 rounded-full bg-sky-400/50"></span>
@@ -1821,7 +1819,7 @@
                 <!-- Timeline Item 01: B.Tech -->
                 <div class="relative group">
                     <!-- Left Ribbon Badge (Desktop Absolute Left) -->
-                    <div class="hidden sm:flex items-center justify-center absolute -left-48 md:-left-56 top-3 w-32 md:w-36 h-10 rounded-md bg-[#0a1428] border border-sky-500/60 text-sky-300 font-mono font-bold text-xs sm:text-sm tracking-wider shadow-[0_0_15px_rgba(56,189,248,0.3)] clip-ribbon">
+                    <div class="hidden sm:flex items-center justify-center absolute -left-48 md:-left-56 top-3 w-32 md:w-36 h-10 rounded-md bg-[#0a1428] border border-sky-500/60 text-cream font-mono font-bold text-xs sm:text-sm tracking-wider shadow-[0_0_15px_rgba(56,189,248,0.3)] clip-ribbon">
                         2024 – 2027
                     </div>
 
@@ -1839,12 +1837,12 @@
                         <div class="absolute top-0 right-0 w-8 h-8 border-t border-r border-sky-400/60 pointer-events-none"></div>
 
                         <!-- Mobile Year Pill -->
-                        <div class="sm:hidden inline-block mb-3 px-3 py-1 bg-sky-950/80 border border-sky-400/50 text-sky-300 text-xs font-mono font-bold rounded">
+                        <div class="sm:hidden inline-block mb-3 px-3 py-1 bg-sky-950/80 border border-sky-400/50 text-cream text-xs font-mono font-bold rounded">
                             2024 – 2027
                         </div>
 
                         <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-full bg-sky-950/80 border border-sky-400/60 flex items-center justify-center text-sky-300 shrink-0 shadow-[0_0_15px_rgba(56,189,248,0.3)]">
+                            <div class="w-12 h-12 rounded-full bg-sky-950/80 border border-sky-400/60 flex items-center justify-center text-cream shrink-0 shadow-[0_0_15px_rgba(56,189,248,0.3)]">
                                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5z" />
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
@@ -1854,10 +1852,10 @@
                                 <h3 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight mb-1">
                                     Bachelor of Technology (B.Tech) – AI &amp; ML
                                 </h3>
-                                <p class="text-sky-400 font-bold text-sm sm:text-base mb-3">
+                                <p class="text-cream font-bold text-sm sm:text-base mb-3">
                                     Vasireddy Venkatadri Institute of Technology (VVIT)
                                 </p>
-                                <p class="text-sm sm:text-base text-slate-300 leading-relaxed font-normal">
+                                <p class="text-sm sm:text-base text-cream leading-relaxed font-normal">
                                     Specializing in Artificial Intelligence and Machine Learning with active practical experience building intelligent assistants, smart automation tools, and physical robotics systems using Raspberry Pi and microcontrollers.
                                 </p>
                             </div>
@@ -1868,7 +1866,7 @@
                 <!-- Timeline Item 02: Diploma -->
                 <div class="relative group">
                     <!-- Left Ribbon Badge -->
-                    <div class="hidden sm:flex items-center justify-center absolute -left-48 md:-left-56 top-3 w-32 md:w-36 h-10 rounded-md bg-[#241705] border border-amber-500/60 text-amber-300 font-mono font-bold text-xs sm:text-sm tracking-wider shadow-[0_0_15px_rgba(245,158,11,0.3)] clip-ribbon">
+                    <div class="hidden sm:flex items-center justify-center absolute -left-48 md:-left-56 top-3 w-32 md:w-36 h-10 rounded-md bg-[#241705] border border-amber-500/60 text-cream font-mono font-bold text-xs sm:text-sm tracking-wider shadow-[0_0_15px_rgba(245,158,11,0.3)] clip-ribbon">
                         2021 – 2024
                     </div>
 
@@ -1885,12 +1883,12 @@
                         <div class="absolute top-0 right-0 w-8 h-8 border-t border-r border-amber-400/60 pointer-events-none"></div>
 
                         <!-- Mobile Year Pill -->
-                        <div class="sm:hidden inline-block mb-3 px-3 py-1 bg-amber-950/80 border border-amber-400/50 text-amber-300 text-xs font-mono font-bold rounded">
+                        <div class="sm:hidden inline-block mb-3 px-3 py-1 bg-amber-950/80 border border-amber-400/50 text-cream text-xs font-mono font-bold rounded">
                             2021 – 2024
                         </div>
 
                         <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-full bg-amber-950/80 border border-amber-400/60 flex items-center justify-center text-amber-300 shrink-0 shadow-[0_0_15px_rgba(245,158,11,0.3)]">
+                            <div class="w-12 h-12 rounded-full bg-amber-950/80 border border-amber-400/60 flex items-center justify-center text-cream shrink-0 shadow-[0_0_15px_rgba(245,158,11,0.3)]">
                                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                                 </svg>
@@ -1899,11 +1897,11 @@
                                 <h3 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight mb-1">
                                     Diploma in Computer Science &amp; Engineering
                                 </h3>
-                                <p class="text-amber-400 font-bold text-sm sm:text-base mb-3 flex flex-wrap items-center gap-3">
+                                <p class="text-cream font-bold text-sm sm:text-base mb-3 flex flex-wrap items-center gap-3">
                                     Guntur Engineering College
-                                    <span class="px-3 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 text-xs font-mono font-bold">72.52% Aggregate</span>
+                                    <span class="px-3 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/50 text-cream text-xs font-mono font-bold">72.52% Aggregate</span>
                                 </p>
-                                <p class="text-sm sm:text-base text-slate-300 leading-relaxed font-normal">
+                                <p class="text-sm sm:text-base text-cream leading-relaxed font-normal">
                                     Gained strong fundamental knowledge in data structures, algorithms, object-oriented programming, database management, and network security.
                                 </p>
                             </div>
@@ -1914,7 +1912,7 @@
                 <!-- Timeline Item 03: 10th Standard -->
                 <div class="relative group">
                     <!-- Left Ribbon Badge -->
-                    <div class="hidden sm:flex items-center justify-center absolute -left-48 md:-left-56 top-3 w-32 md:w-36 h-10 rounded-md bg-[#041a14] border border-emerald-500/60 text-emerald-300 font-mono font-bold text-xs sm:text-sm tracking-wider shadow-[0_0_15px_rgba(16,185,129,0.3)] clip-ribbon">
+                    <div class="hidden sm:flex items-center justify-center absolute -left-48 md:-left-56 top-3 w-32 md:w-36 h-10 rounded-md bg-[#041a14] border border-emerald-500/60 text-cream font-mono font-bold text-xs sm:text-sm tracking-wider shadow-[0_0_15px_rgba(16,185,129,0.3)] clip-ribbon">
                         2020 – 2021
                     </div>
 
@@ -1931,12 +1929,12 @@
                         <div class="absolute top-0 right-0 w-8 h-8 border-t border-r border-emerald-400/60 pointer-events-none"></div>
 
                         <!-- Mobile Year Pill -->
-                        <div class="sm:hidden inline-block mb-3 px-3 py-1 bg-emerald-950/80 border border-emerald-400/50 text-emerald-300 text-xs font-mono font-bold rounded">
+                        <div class="sm:hidden inline-block mb-3 px-3 py-1 bg-emerald-950/80 border border-emerald-400/50 text-cream text-xs font-mono font-bold rounded">
                             2020 – 2021
                         </div>
 
                         <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-full bg-emerald-950/80 border border-emerald-400/60 flex items-center justify-center text-emerald-300 shrink-0 shadow-[0_0_15px_rgba(16,185,129,0.3)]">
+                            <div class="w-12 h-12 rounded-full bg-emerald-950/80 border border-emerald-400/60 flex items-center justify-center text-cream shrink-0 shadow-[0_0_15px_rgba(16,185,129,0.3)]">
                                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5z" />
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0112 20.055a11.952 11.952 0 01-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
@@ -1946,9 +1944,9 @@
                                 <h3 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight mb-1">
                                     Secondary School Certificate (10th Standard)
                                 </h3>
-                                <p class="text-emerald-400 font-bold text-sm sm:text-base flex flex-wrap items-center gap-3">
+                                <p class="text-cream font-bold text-sm sm:text-base flex flex-wrap items-center gap-3">
                                     Sri Santhinikethan EM School
-                                    <span class="px-3 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-emerald-300 text-xs font-mono font-bold">100.00% Score</span>
+                                    <span class="px-3 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-cream text-xs font-mono font-bold">100.00% Score</span>
                                 </p>
                             </div>
                         </div>
@@ -1969,7 +1967,7 @@
                 <div>
                     <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight flex items-center gap-3">
                         Featured Projects
-                        <span class="text-xs font-mono font-normal text-[#ccff00] border border-[#ccff00]/30 px-2.5 py-0.5 rounded-full bg-[#ccff00]/10">05 Interactive Cards</span>
+                        <span class="text-xs font-mono font-normal text-[#eae4d6] border border-[#eae4d6]/30 px-2.5 py-0.5 rounded-full bg-[#eae4d6]/10">05 Interactive Cards</span>
                     </h2>
                 </div>
 
@@ -1977,16 +1975,16 @@
                 <div class="flex flex-wrap items-center justify-center md:justify-end gap-3">
                     <div class="relative w-48 sm:w-64">
                         <input id="projectSearch" type="text" placeholder="Search keyword..."
-                            class="w-full pl-9 pr-4 py-2 rounded-full bg-[#121215] border border-white/10 text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-[#ccff00] transition-all" />
-                        <svg class="w-3.5 h-3.5 absolute left-3 top-2.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            class="w-full pl-9 pr-4 py-2 rounded-full bg-[#121215] border border-white/10 text-xs font-mono text-white placeholder-slate-500 focus:outline-none focus:border-[#eae4d6] transition-all" />
+                        <svg class="w-3.5 h-3.5 absolute left-3 top-2.5 text-cream" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
                         </svg>
                     </div>
                     <div class="flex flex-wrap gap-2">
-                        <button class="filter-btn active px-4 py-1.5 rounded-full text-xs font-mono font-bold uppercase border border-white/10 transition-all text-slate-300 hover:text-white" data-category="all">All</button>
-                        <button class="filter-btn px-4 py-1.5 rounded-full text-xs font-mono font-bold uppercase border border-white/10 transition-all text-slate-400 hover:text-white" data-category="ai-ml">AI &amp; Voice</button>
-                        <button class="filter-btn px-4 py-1.5 rounded-full text-xs font-mono font-bold uppercase border border-white/10 transition-all text-slate-400 hover:text-white" data-category="robotics">Robotics</button>
-                        <button class="filter-btn px-4 py-1.5 rounded-full text-xs font-mono font-bold uppercase border border-white/10 transition-all text-slate-400 hover:text-white" data-category="web">Web &amp; RAG</button>
+                        <button class="filter-btn active px-4 py-1.5 rounded-full text-xs font-mono font-bold uppercase border border-white/10 transition-all text-cream hover:text-white" data-category="all">All</button>
+                        <button class="filter-btn px-4 py-1.5 rounded-full text-xs font-mono font-bold uppercase border border-white/10 transition-all text-cream hover:text-white" data-category="ai-ml">AI &amp; Voice</button>
+                        <button class="filter-btn px-4 py-1.5 rounded-full text-xs font-mono font-bold uppercase border border-white/10 transition-all text-cream hover:text-white" data-category="robotics">Robotics</button>
+                        <button class="filter-btn px-4 py-1.5 rounded-full text-xs font-mono font-bold uppercase border border-white/10 transition-all text-cream hover:text-white" data-category="web">Web &amp; RAG</button>
                     </div>
                 </div>
             </div>
@@ -1996,15 +1994,15 @@
                 <div id="projectsTrack" class="flex gap-16 sm:gap-24 md:gap-32 items-center px-[6vw] sm:px-[10vw] md:px-[12.5vw] will-change-transform">
 
                     <!-- Project Card 01 -->
-                    <div class="project-card w-[88vw] sm:w-[80vw] md:w-[75vw] lg:w-[880px] shrink-0 bg-[#121215] border border-white/10 rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col lg:flex-row gap-8 lg:gap-12 justify-between group hover:border-[#ccff00]/60 transition-all shadow-2xl"
+                    <div class="project-card w-[88vw] sm:w-[80vw] md:w-[75vw] lg:w-[880px] shrink-0 bg-[#121215] border border-white/10 rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col lg:flex-row gap-8 lg:gap-12 justify-between group hover:border-[#eae4d6]/60 transition-all shadow-2xl"
                         data-category="ai-ml" data-title="desktop ai voice assistant python speech pyttsx3">
                         
                         <!-- Left Media -->
                         <div class="w-full lg:w-1/2 h-56 sm:h-72 lg:h-80 relative rounded-2xl overflow-hidden bg-black border border-white/5 shrink-0">
-                            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#ccff00] z-20 pointer-events-none"></div>
+                            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#eae4d6] z-20 pointer-events-none"></div>
                             <img src="ai assistant.jpg" alt="Desktop AI Assistant" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                            <a href="project-ai-assistant.html" class="absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-[#ccff00] text-black flex items-center justify-center font-black text-base shadow-[0_0_15px_rgba(204,255,0,0.4)] hover:scale-110 transition-transform">↗</a>
-                            <div class="absolute bottom-3.5 left-3.5 z-10 text-[10px] font-mono tracking-widest text-[#ccff00] uppercase bg-black/80 px-3 py-1 rounded border border-[#ccff00]/30 backdrop-blur-sm">
+                            <a href="project-ai-assistant.html" class="absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-[#eae4d6] text-black flex items-center justify-center font-black text-base shadow-[0_0_15px_rgba(204,255,0,0.4)] hover:scale-110 transition-transform">↗</a>
+                            <div class="absolute bottom-3.5 left-3.5 z-10 text-[10px] font-mono tracking-widest text-[#eae4d6] uppercase bg-black/80 px-3 py-1 rounded border border-[#eae4d6]/30 backdrop-blur-sm">
                                 VOICE INTELLIGENCE
                             </div>
                         </div>
@@ -2014,25 +2012,25 @@
                             <div>
                                 <div class="flex justify-between items-center mb-4 pb-3 border-b border-white/10">
                                     <div class="flex items-center gap-3">
-                                        <span class="text-sm font-mono font-extrabold text-[#ccff00]">01 / 05</span>
-                                        <span class="text-xs font-mono tracking-wider text-slate-400 uppercase">AI &amp; VOICE ASSISTANT</span>
+                                        <span class="text-sm font-mono font-extrabold text-[#eae4d6]">01 / 05</span>
+                                        <span class="text-xs font-mono tracking-wider text-cream uppercase">AI &amp; VOICE ASSISTANT</span>
                                     </div>
-                                    <span class="w-2.5 h-2.5 rounded-full bg-[#ccff00] shadow-[0_0_8px_#ccff00]"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#eae4d6] shadow-[0_0_8px_#eae4d6]"></span>
                                 </div>
-                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3 group-hover:text-[#ccff00] transition-colors">Desktop AI Voice Assistant</h3>
-                                <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6 font-medium">Python-powered voice assistant capable of controlling local system applications, executing web searches, playing media, and processing natural language voice queries seamlessly.</p>
+                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3 group-hover:text-[#eae4d6] transition-colors">Desktop AI Voice Assistant</h3>
+                                <p class="text-sm sm:text-base text-cream leading-relaxed mb-6 font-medium">Python-powered voice assistant capable of controlling local system applications, executing web searches, playing media, and processing natural language voice queries seamlessly.</p>
                             </div>
                             <div>
                                 <div class="flex flex-wrap gap-2 mb-6 font-mono text-xs">
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">Python</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">pyttsx3</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">SpeechRecognition</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">Python</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">pyttsx3</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">SpeechRecognition</span>
                                 </div>
                                 <div class="flex items-center gap-5 pt-4 border-t border-white/10">
-                                    <a href="project-ai-assistant.html" class="px-5 py-2.5 rounded-full bg-[#ccff00] text-black font-extrabold font-mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(204,255,0,0.3)] hover:scale-105 transition-transform inline-flex items-center gap-2">
+                                    <a href="project-ai-assistant.html" class="px-5 py-2.5 rounded-full bg-[#eae4d6] text-black font-extrabold font-mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(204,255,0,0.3)] hover:scale-105 transition-transform inline-flex items-center gap-2">
                                         OPEN CASE STUDY ↗
                                     </a>
-                                    <a href="https://github.com/Rajavardhan035" target="_blank" class="text-xs font-mono text-slate-400 hover:text-white uppercase tracking-widest transition-colors">
+                                    <a href="https://github.com/Rajavardhan035" target="_blank" class="text-xs font-mono text-cream hover:text-white uppercase tracking-widest transition-colors">
                                         CODE REPO ↗
                                     </a>
                                 </div>
@@ -2041,15 +2039,15 @@
                     </div>
 
                     <!-- Project Card 02 -->
-                    <div class="project-card w-[88vw] sm:w-[80vw] md:w-[75vw] lg:w-[880px] shrink-0 bg-[#121215] border border-white/10 rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col lg:flex-row gap-8 lg:gap-12 justify-between group hover:border-[#ccff00]/60 transition-all shadow-2xl"
+                    <div class="project-card w-[88vw] sm:w-[80vw] md:w-[75vw] lg:w-[880px] shrink-0 bg-[#121215] border border-white/10 rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col lg:flex-row gap-8 lg:gap-12 justify-between group hover:border-[#eae4d6]/60 transition-all shadow-2xl"
                         data-category="robotics" data-title="smart home assistant 4wd robot raspberry pi gpio python sensors">
                         
                         <!-- Left Media -->
                         <div class="w-full lg:w-1/2 h-56 sm:h-72 lg:h-80 relative rounded-2xl overflow-hidden bg-black border border-white/5 shrink-0">
-                            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#ccff00] z-20 pointer-events-none"></div>
+                            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#eae4d6] z-20 pointer-events-none"></div>
                             <img src="robot.png" alt="4WD Robot" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                            <a href="project-4wd-robot.html" class="absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-[#ccff00] text-black flex items-center justify-center font-black text-base shadow-[0_0_15px_rgba(204,255,0,0.4)] hover:scale-110 transition-transform">↗</a>
-                            <div class="absolute bottom-3.5 left-3.5 z-10 text-[10px] font-mono tracking-widest text-[#ccff00] uppercase bg-black/80 px-3 py-1 rounded border border-[#ccff00]/30 backdrop-blur-sm">
+                            <a href="project-4wd-robot.html" class="absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-[#eae4d6] text-black flex items-center justify-center font-black text-base shadow-[0_0_15px_rgba(204,255,0,0.4)] hover:scale-110 transition-transform">↗</a>
+                            <div class="absolute bottom-3.5 left-3.5 z-10 text-[10px] font-mono tracking-widest text-[#eae4d6] uppercase bg-black/80 px-3 py-1 rounded border border-[#eae4d6]/30 backdrop-blur-sm">
                                 EMBEDDED HARDWARE
                             </div>
                         </div>
@@ -2059,25 +2057,25 @@
                             <div>
                                 <div class="flex justify-between items-center mb-4 pb-3 border-b border-white/10">
                                     <div class="flex items-center gap-3">
-                                        <span class="text-sm font-mono font-extrabold text-[#ccff00]">02 / 05</span>
-                                        <span class="text-xs font-mono tracking-wider text-slate-400 uppercase">ROBOTICS &amp; HARDWARE</span>
+                                        <span class="text-sm font-mono font-extrabold text-[#eae4d6]">02 / 05</span>
+                                        <span class="text-xs font-mono tracking-wider text-cream uppercase">ROBOTICS &amp; HARDWARE</span>
                                     </div>
-                                    <span class="w-2.5 h-2.5 rounded-full bg-[#ccff00] shadow-[0_0_8px_#ccff00]"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#eae4d6] shadow-[0_0_8px_#eae4d6]"></span>
                                 </div>
-                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3 group-hover:text-[#ccff00] transition-colors">Smart Home Assistant 4WD Robot</h3>
-                                <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6 font-medium">Raspberry Pi–powered 4WD autonomous chassis equipped with ultrasonic obstacle avoidance, motor driver control, and real-time sensor processing for physical navigation.</p>
+                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3 group-hover:text-[#eae4d6] transition-colors">Smart Home Assistant 4WD Robot</h3>
+                                <p class="text-sm sm:text-base text-cream leading-relaxed mb-6 font-medium">Raspberry Pi–powered 4WD autonomous chassis equipped with ultrasonic obstacle avoidance, motor driver control, and real-time sensor processing for physical navigation.</p>
                             </div>
                             <div>
                                 <div class="flex flex-wrap gap-2 mb-6 font-mono text-xs">
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">Raspberry Pi</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">GPIO</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">Python</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">Raspberry Pi</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">GPIO</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">Python</span>
                                 </div>
                                 <div class="flex items-center gap-5 pt-4 border-t border-white/10">
-                                    <a href="project-4wd-robot.html" class="px-5 py-2.5 rounded-full bg-[#ccff00] text-black font-extrabold font-mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(204,255,0,0.3)] hover:scale-105 transition-transform inline-flex items-center gap-2">
+                                    <a href="project-4wd-robot.html" class="px-5 py-2.5 rounded-full bg-[#eae4d6] text-black font-extrabold font-mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(204,255,0,0.3)] hover:scale-105 transition-transform inline-flex items-center gap-2">
                                         OPEN CASE STUDY ↗
                                     </a>
-                                    <a href="https://github.com/Rajavardhan035" target="_blank" class="text-xs font-mono text-slate-400 hover:text-white uppercase tracking-widest transition-colors">
+                                    <a href="https://github.com/Rajavardhan035" target="_blank" class="text-xs font-mono text-cream hover:text-white uppercase tracking-widest transition-colors">
                                         CODE REPO ↗
                                     </a>
                                 </div>
@@ -2086,15 +2084,15 @@
                     </div>
 
                     <!-- Project Card 03 -->
-                    <div class="project-card w-[88vw] sm:w-[80vw] md:w-[75vw] lg:w-[880px] shrink-0 bg-[#121215] border border-white/10 rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col lg:flex-row gap-8 lg:gap-12 justify-between group hover:border-[#ccff00]/60 transition-all shadow-2xl"
+                    <div class="project-card w-[88vw] sm:w-[80vw] md:w-[75vw] lg:w-[880px] shrink-0 bg-[#121215] border border-white/10 rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col lg:flex-row gap-8 lg:gap-12 justify-between group hover:border-[#eae4d6]/60 transition-all shadow-2xl"
                         data-category="robotics" data-title="smart waste collection routing system flask iot sensors python algorithms">
                         
                         <!-- Left Media -->
                         <div class="w-full lg:w-1/2 h-56 sm:h-72 lg:h-80 relative rounded-2xl overflow-hidden bg-black border border-white/5 shrink-0">
-                            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#ccff00] z-20 pointer-events-none"></div>
+                            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#eae4d6] z-20 pointer-events-none"></div>
                             <img src="swm.png" alt="Smart Waste System" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                            <a href="project-smart-waste.html" class="absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-[#ccff00] text-black flex items-center justify-center font-black text-base shadow-[0_0_15px_rgba(204,255,0,0.4)] hover:scale-110 transition-transform">↗</a>
-                            <div class="absolute bottom-3.5 left-3.5 z-10 text-[10px] font-mono tracking-widest text-[#ccff00] uppercase bg-black/80 px-3 py-1 rounded border border-[#ccff00]/30 backdrop-blur-sm">
+                            <a href="project-smart-waste.html" class="absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-[#eae4d6] text-black flex items-center justify-center font-black text-base shadow-[0_0_15px_rgba(204,255,0,0.4)] hover:scale-110 transition-transform">↗</a>
+                            <div class="absolute bottom-3.5 left-3.5 z-10 text-[10px] font-mono tracking-widest text-[#eae4d6] uppercase bg-black/80 px-3 py-1 rounded border border-[#eae4d6]/30 backdrop-blur-sm">
                                 URBAN ROUTE OPTIMIZATION
                             </div>
                         </div>
@@ -2104,25 +2102,25 @@
                             <div>
                                 <div class="flex justify-between items-center mb-4 pb-3 border-b border-white/10">
                                     <div class="flex items-center gap-3">
-                                        <span class="text-sm font-mono font-extrabold text-[#ccff00]">03 / 05</span>
-                                        <span class="text-xs font-mono tracking-wider text-slate-400 uppercase">IOT SIMULATION &amp; FLASK</span>
+                                        <span class="text-sm font-mono font-extrabold text-[#eae4d6]">03 / 05</span>
+                                        <span class="text-xs font-mono tracking-wider text-cream uppercase">IOT SIMULATION &amp; FLASK</span>
                                     </div>
-                                    <span class="w-2.5 h-2.5 rounded-full bg-[#ccff00] shadow-[0_0_8px_#ccff00]"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#eae4d6] shadow-[0_0_8px_#eae4d6]"></span>
                                 </div>
-                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3 group-hover:text-[#ccff00] transition-colors">Smart Waste Routing Engine</h3>
-                                <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6 font-medium">Flask-based smart city optimization platform simulating ultrasonic fill-level sensors across urban waste bins to compute shortest collection routes dynamically.</p>
+                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3 group-hover:text-[#eae4d6] transition-colors">Smart Waste Routing Engine</h3>
+                                <p class="text-sm sm:text-base text-cream leading-relaxed mb-6 font-medium">Flask-based smart city optimization platform simulating ultrasonic fill-level sensors across urban waste bins to compute shortest collection routes dynamically.</p>
                             </div>
                             <div>
                                 <div class="flex flex-wrap gap-2 mb-6 font-mono text-xs">
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">Flask</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">Python</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">IoT Simulation</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">Flask</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">Python</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">IoT Simulation</span>
                                 </div>
                                 <div class="flex items-center gap-5 pt-4 border-t border-white/10">
-                                    <a href="project-smart-waste.html" class="px-5 py-2.5 rounded-full bg-[#ccff00] text-black font-extrabold font-mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(204,255,0,0.3)] hover:scale-105 transition-transform inline-flex items-center gap-2">
+                                    <a href="project-smart-waste.html" class="px-5 py-2.5 rounded-full bg-[#eae4d6] text-black font-extrabold font-mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(204,255,0,0.3)] hover:scale-105 transition-transform inline-flex items-center gap-2">
                                         OPEN CASE STUDY ↗
                                     </a>
-                                    <a href="https://github.com/Rajavardhan035" target="_blank" class="text-xs font-mono text-slate-400 hover:text-white uppercase tracking-widest transition-colors">
+                                    <a href="https://github.com/Rajavardhan035" target="_blank" class="text-xs font-mono text-cream hover:text-white uppercase tracking-widest transition-colors">
                                         CODE REPO ↗
                                     </a>
                                 </div>
@@ -2131,15 +2129,15 @@
                     </div>
 
                     <!-- Project Card 04 -->
-                    <div class="project-card w-[88vw] sm:w-[80vw] md:w-[75vw] lg:w-[880px] shrink-0 bg-[#121215] border border-white/10 rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col lg:flex-row gap-8 lg:gap-12 justify-between group hover:border-[#ccff00]/60 transition-all shadow-2xl"
+                    <div class="project-card w-[88vw] sm:w-[80vw] md:w-[75vw] lg:w-[880px] shrink-0 bg-[#121215] border border-white/10 rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col lg:flex-row gap-8 lg:gap-12 justify-between group hover:border-[#eae4d6]/60 transition-all shadow-2xl"
                         data-category="web" data-title="restaurant finder pern stack postgresql express react nodejs web app">
                         
                         <!-- Left Media -->
                         <div class="w-full lg:w-1/2 h-56 sm:h-72 lg:h-80 relative rounded-2xl overflow-hidden bg-black border border-white/5 shrink-0">
-                            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#ccff00] z-20 pointer-events-none"></div>
+                            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#eae4d6] z-20 pointer-events-none"></div>
                             <img src="Restaurant.jpg" alt="Restaurant Finder PERN" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                            <a href="project-restaurant-finder.html" class="absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-[#ccff00] text-black flex items-center justify-center font-black text-base shadow-[0_0_15px_rgba(204,255,0,0.4)] hover:scale-110 transition-transform">↗</a>
-                            <div class="absolute bottom-3.5 left-3.5 z-10 text-[10px] font-mono tracking-widest text-[#ccff00] uppercase bg-black/80 px-3 py-1 rounded border border-[#ccff00]/30 backdrop-blur-sm">
+                            <a href="project-restaurant-finder.html" class="absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-[#eae4d6] text-black flex items-center justify-center font-black text-base shadow-[0_0_15px_rgba(204,255,0,0.4)] hover:scale-110 transition-transform">↗</a>
+                            <div class="absolute bottom-3.5 left-3.5 z-10 text-[10px] font-mono tracking-widest text-[#eae4d6] uppercase bg-black/80 px-3 py-1 rounded border border-[#eae4d6]/30 backdrop-blur-sm">
                                 FULL-STACK ARCHITECTURE
                             </div>
                         </div>
@@ -2149,26 +2147,26 @@
                             <div>
                                 <div class="flex justify-between items-center mb-4 pb-3 border-b border-white/10">
                                     <div class="flex items-center gap-3">
-                                        <span class="text-sm font-mono font-extrabold text-[#ccff00]">04 / 05</span>
-                                        <span class="text-xs font-mono tracking-wider text-slate-400 uppercase">PERN STACK FULL-STACK</span>
+                                        <span class="text-sm font-mono font-extrabold text-[#eae4d6]">04 / 05</span>
+                                        <span class="text-xs font-mono tracking-wider text-cream uppercase">PERN STACK FULL-STACK</span>
                                     </div>
-                                    <span class="w-2.5 h-2.5 rounded-full bg-[#ccff00] shadow-[0_0_8px_#ccff00]"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#eae4d6] shadow-[0_0_8px_#eae4d6]"></span>
                                 </div>
-                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3 group-hover:text-[#ccff00] transition-colors">Restaurant Finder (PERN Stack)</h3>
-                                <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6 font-medium">Full-stack web application featuring relational database schemas, dynamic location queries, user reviews, and real-time restaurant discovery.</p>
+                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3 group-hover:text-[#eae4d6] transition-colors">Restaurant Finder (PERN Stack)</h3>
+                                <p class="text-sm sm:text-base text-cream leading-relaxed mb-6 font-medium">Full-stack web application featuring relational database schemas, dynamic location queries, user reviews, and real-time restaurant discovery.</p>
                             </div>
                             <div>
                                 <div class="flex flex-wrap gap-2 mb-6 font-mono text-xs">
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">PostgreSQL</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">Express</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">React</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">Node</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">PostgreSQL</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">Express</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">React</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">Node</span>
                                 </div>
                                 <div class="flex items-center gap-5 pt-4 border-t border-white/10">
-                                    <a href="project-restaurant-finder.html" class="px-5 py-2.5 rounded-full bg-[#ccff00] text-black font-extrabold font-mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(204,255,0,0.3)] hover:scale-105 transition-transform inline-flex items-center gap-2">
+                                    <a href="project-restaurant-finder.html" class="px-5 py-2.5 rounded-full bg-[#eae4d6] text-black font-extrabold font-mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(204,255,0,0.3)] hover:scale-105 transition-transform inline-flex items-center gap-2">
                                         OPEN CASE STUDY ↗
                                     </a>
-                                    <a href="https://github.com/Rajavardhan035" target="_blank" class="text-xs font-mono text-slate-400 hover:text-white uppercase tracking-widest transition-colors">
+                                    <a href="https://github.com/Rajavardhan035" target="_blank" class="text-xs font-mono text-cream hover:text-white uppercase tracking-widest transition-colors">
                                         CODE REPO ↗
                                     </a>
                                 </div>
@@ -2177,15 +2175,15 @@
                     </div>
 
                     <!-- Project Card 05 -->
-                    <div class="project-card w-[88vw] sm:w-[80vw] md:w-[75vw] lg:w-[880px] shrink-0 bg-[#121215] border border-white/10 rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col lg:flex-row gap-8 lg:gap-12 justify-between group hover:border-[#ccff00]/60 transition-all shadow-2xl"
+                    <div class="project-card w-[88vw] sm:w-[80vw] md:w-[75vw] lg:w-[880px] shrink-0 bg-[#121215] border border-white/10 rounded-3xl p-6 sm:p-10 md:p-12 flex flex-col lg:flex-row gap-8 lg:gap-12 justify-between group hover:border-[#eae4d6]/60 transition-all shadow-2xl"
                         data-category="web" data-title="hybrid rag search application retrieval augmented generation pdf embeddings vector search">
                         
                         <!-- Left Media -->
                         <div class="w-full lg:w-1/2 h-56 sm:h-72 lg:h-80 relative rounded-2xl overflow-hidden bg-black border border-white/5 shrink-0">
-                            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#ccff00] z-20 pointer-events-none"></div>
+                            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-[#eae4d6] z-20 pointer-events-none"></div>
                             <img src="RAG.png" alt="Hybrid RAG System" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                            <a href="project-rag-system.html" class="absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-[#ccff00] text-black flex items-center justify-center font-black text-base shadow-[0_0_15px_rgba(204,255,0,0.4)] hover:scale-110 transition-transform">↗</a>
-                            <div class="absolute bottom-3.5 left-3.5 z-10 text-[10px] font-mono tracking-widest text-[#ccff00] uppercase bg-black/80 px-3 py-1 rounded border border-[#ccff00]/30 backdrop-blur-sm">
+                            <a href="project-rag-system.html" class="absolute top-3.5 right-3.5 w-11 h-11 rounded-full bg-[#eae4d6] text-black flex items-center justify-center font-black text-base shadow-[0_0_15px_rgba(204,255,0,0.4)] hover:scale-110 transition-transform">↗</a>
+                            <div class="absolute bottom-3.5 left-3.5 z-10 text-[10px] font-mono tracking-widest text-[#eae4d6] uppercase bg-black/80 px-3 py-1 rounded border border-[#eae4d6]/30 backdrop-blur-sm">
                                 VECTOR SEARCH &amp; LLMS
                             </div>
                         </div>
@@ -2195,25 +2193,25 @@
                             <div>
                                 <div class="flex justify-between items-center mb-4 pb-3 border-b border-white/10">
                                     <div class="flex items-center gap-3">
-                                        <span class="text-sm font-mono font-extrabold text-[#ccff00]">05 / 05</span>
-                                        <span class="text-xs font-mono tracking-wider text-slate-400 uppercase">GENAI &amp; VECTOR SEARCH</span>
+                                        <span class="text-sm font-mono font-extrabold text-[#eae4d6]">05 / 05</span>
+                                        <span class="text-xs font-mono tracking-wider text-cream uppercase">GENAI &amp; VECTOR SEARCH</span>
                                     </div>
-                                    <span class="w-2.5 h-2.5 rounded-full bg-[#ccff00] shadow-[0_0_8px_#ccff00]"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#eae4d6] shadow-[0_0_8px_#eae4d6]"></span>
                                 </div>
-                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3 group-hover:text-[#ccff00] transition-colors">Hybrid RAG Search Engine</h3>
-                                <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6 font-medium">Local Retrieval-Augmented Generation engine indexing PDFs, text documents, and images for instant semantic search, contextual embeddings, and precise query retrieval.</p>
+                                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mb-3 group-hover:text-[#eae4d6] transition-colors">Hybrid RAG Search Engine</h3>
+                                <p class="text-sm sm:text-base text-cream leading-relaxed mb-6 font-medium">Local Retrieval-Augmented Generation engine indexing PDFs, text documents, and images for instant semantic search, contextual embeddings, and precise query retrieval.</p>
                             </div>
                             <div>
                                 <div class="flex flex-wrap gap-2 mb-6 font-mono text-xs">
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">RAG</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">Embeddings</span>
-                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-slate-300">Vector DB</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">RAG</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">Embeddings</span>
+                                    <span class="px-3 py-1 rounded-md bg-[#18181c] border border-white/10 text-cream">Vector DB</span>
                                 </div>
                                 <div class="flex items-center gap-5 pt-4 border-t border-white/10">
-                                    <a href="project-rag-system.html" class="px-5 py-2.5 rounded-full bg-[#ccff00] text-black font-extrabold font-mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(204,255,0,0.3)] hover:scale-105 transition-transform inline-flex items-center gap-2">
+                                    <a href="project-rag-system.html" class="px-5 py-2.5 rounded-full bg-[#eae4d6] text-black font-extrabold font-mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(204,255,0,0.3)] hover:scale-105 transition-transform inline-flex items-center gap-2">
                                         OPEN CASE STUDY ↗
                                     </a>
-                                    <a href="https://github.com/Rajavardhan035" target="_blank" class="text-xs font-mono text-slate-400 hover:text-white uppercase tracking-widest transition-colors">
+                                    <a href="https://github.com/Rajavardhan035" target="_blank" class="text-xs font-mono text-cream hover:text-white uppercase tracking-widest transition-colors">
                                         CODE REPO ↗
                                     </a>
                                 </div>
@@ -2225,10 +2223,10 @@
             </div>
 
             <!-- Bottom Progress Helper Bar -->
-            <div class="max-w-7xl w-full mx-auto flex items-center justify-between pt-4 border-t border-white/10 text-xs font-mono text-slate-400 z-20 shrink-0">
-                <span>SCROLL DOWN TO SLIDE SLIDES RIGHT ➔</span>
-                <div class="w-32 h-1 bg-white/10 rounded-full overflow-hidden">
-                    <div id="projectsProgressBar" class="h-full bg-[#ccff00] w-0 transition-all"></div>
+            <div class="max-w-7xl w-full mx-auto flex items-center justify-between pt-4 border-t border-white/10 text-xs font-mono text-cream z-20 shrink-0">
+                <span>SCROLL TO EXPLORE PROJECTS ↓</span>
+                <div class="project-controls"><button id="projectPrev" type="button" aria-label="Previous project">←</button><span id="projectPosition" aria-live="polite">01 / 05</span><button id="projectNext" type="button" aria-label="Next project">→</button></div><div class="w-32 h-1 bg-white/10 rounded-full overflow-hidden">
+                    <div id="projectsProgressBar" class="h-full bg-[#eae4d6] w-0 transition-all"></div>
                 </div>
             </div>
 
@@ -2237,6 +2235,7 @@
 
     <!-- Skills Section -->
     <section id="skills" class="py-16 sm:py-24 relative bg-[#0C0C0C] text-white">
+<div class="editorial-index"><span>04 / THE TOOLKIT</span><span>RAJAVARDHAN — 2026</span></div>
         <div class="max-w-6xl mx-auto px-4">
             <h2
                 class="section-heading text-2xl sm:text-4xl font-extrabold text-center mb-12 text-white">
@@ -2261,7 +2260,7 @@
                 <!-- Skill Card 1: Python -->
                 <div class="skill-card min-card p-6 flex flex-col items-center text-center group" data-skill-cat="ai">
                     <div
-                        class="w-12 h-12 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        class="w-12 h-12 rounded-xl bg-sky-500/10 text-cream dark:text-sky-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                         <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
                             <path
                                 d="M11.926 0C5.397 0 5.82 2.84 5.82 2.84l.006 2.946h5.961v.844H3.456S0 6.204 0 12.753c0 6.55 3.02 6.326 3.02 6.326h1.802v-2.532s-.098-3.02 2.97-3.02h5.12s2.87 0 2.87-2.822V5.82S16.14 0 11.926 0zM8.32 1.834a.972.972 0 1 1 0 1.944.972.972 0 0 1 0-1.944z" />
@@ -2269,29 +2268,29 @@
                                 d="M12.074 24c6.529 0 6.106-2.84 6.106-2.84l-.006-2.946h-5.961v-.844h8.331s3.456.426 3.456-6.123c0-6.55-3.02-6.326-3.02-6.326h-1.802v2.532s.098 3.02-2.97 3.02h-5.12s-2.87 0-2.87 2.822v5.88s-.36 5.82 3.854 5.82zm3.606-1.834a.972.972 0 1 1 0-1.944.972.972 0 0 1 0 1.944z" />
                         </svg>
                     </div>
-                    <h3 class="font-bold text-base text-slate-900 dark:text-slate-100">Python</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">Automation • AI • ML Scripts
+                    <h3 class="font-bold text-base text-cream dark:text-slate-100">Python</h3>
+                    <p class="text-xs text-cream dark:text-slate-400 mt-1 font-medium">Automation • AI • ML Scripts
                     </p>
                 </div>
 
                 <!-- Skill Card 2: Artificial Intelligence -->
                 <div class="skill-card min-card p-6 flex flex-col items-center text-center group" data-skill-cat="ai">
                     <div
-                        class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        class="w-12 h-12 rounded-xl bg-purple-500/10 text-cream dark:text-purple-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                             stroke-linejoin="round" viewBox="0 0 24 24">
                             <path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z" />
                             <path d="M12 6v12M6 12h12M8 8l8 8M16 8l-8 8" />
                         </svg>
                     </div>
-                    <h3 class="font-bold text-base text-slate-900 dark:text-slate-100">Artificial Intelligence</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">GenAI • LLMs • RAG</p>
+                    <h3 class="font-bold text-base text-cream dark:text-slate-100">Artificial Intelligence</h3>
+                    <p class="text-xs text-cream dark:text-slate-400 mt-1 font-medium">GenAI • LLMs • RAG</p>
                 </div>
 
                 <!-- Skill Card 3: Machine Learning -->
                 <div class="skill-card min-card p-6 flex flex-col items-center text-center group" data-skill-cat="ai">
                     <div
-                        class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        class="w-12 h-12 rounded-xl bg-indigo-500/10 text-cream dark:text-indigo-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                             stroke-linejoin="round" viewBox="0 0 24 24">
                             <path d="M3 3v18h18" />
@@ -2299,15 +2298,15 @@
                             <path d="M14 9h5v5" />
                         </svg>
                     </div>
-                    <h3 class="font-bold text-base text-slate-900 dark:text-slate-100">Machine Learning</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">Classification • Training</p>
+                    <h3 class="font-bold text-base text-cream dark:text-slate-100">Machine Learning</h3>
+                    <p class="text-xs text-cream dark:text-slate-400 mt-1 font-medium">Classification • Training</p>
                 </div>
 
                 <!-- Skill Card 4: Robotics -->
                 <div class="skill-card min-card p-6 flex flex-col items-center text-center group"
                     data-skill-cat="hardware">
                     <div
-                        class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        class="w-12 h-12 rounded-xl bg-amber-500/10 text-cream dark:text-amber-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                             stroke-linejoin="round" viewBox="0 0 24 24">
                             <rect x="3" y="11" width="18" height="10" rx="2" />
@@ -2317,15 +2316,15 @@
                             <line x1="16" y1="16" x2="16" y2="16" />
                         </svg>
                     </div>
-                    <h3 class="font-bold text-base text-slate-900 dark:text-slate-100">Robotics</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">Raspberry Pi • 4WD Bots</p>
+                    <h3 class="font-bold text-base text-cream dark:text-slate-100">Robotics</h3>
+                    <p class="text-xs text-cream dark:text-slate-400 mt-1 font-medium">Raspberry Pi • 4WD Bots</p>
                 </div>
 
                 <!-- Skill Card 5: IoT & Sensors -->
                 <div class="skill-card min-card p-6 flex flex-col items-center text-center group"
                     data-skill-cat="hardware">
                     <div
-                        class="w-12 h-12 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        class="w-12 h-12 rounded-xl bg-rose-500/10 text-cream dark:text-rose-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                             stroke-linejoin="round" viewBox="0 0 24 24">
                             <path
@@ -2333,22 +2332,22 @@
                             <circle cx="12" cy="17" r="1" />
                         </svg>
                     </div>
-                    <h3 class="font-bold text-base text-slate-900 dark:text-slate-100">IoT & Sensors</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">ESP32 • Ultrasonic • GPIO</p>
+                    <h3 class="font-bold text-base text-cream dark:text-slate-100">IoT & Sensors</h3>
+                    <p class="text-xs text-cream dark:text-slate-400 mt-1 font-medium">ESP32 • Ultrasonic • GPIO</p>
                 </div>
 
                 <!-- Skill Card 6: Web Development -->
                 <div class="skill-card min-card p-6 flex flex-col items-center text-center group" data-skill-cat="dev">
                     <div
-                        class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        class="w-12 h-12 rounded-xl bg-emerald-500/10 text-cream dark:text-emerald-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                             stroke-linejoin="round" viewBox="0 0 24 24">
                             <polyline points="16 18 22 12 16 6" />
                             <polyline points="8 6 2 12 8 18" />
                         </svg>
                     </div>
-                    <h3 class="font-bold text-base text-slate-900 dark:text-slate-100">Web Development</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">HTML5 • CSS3 • Tailwind</p>
+                    <h3 class="font-bold text-base text-cream dark:text-slate-100">Web Development</h3>
+                    <p class="text-xs text-cream dark:text-slate-400 mt-1 font-medium">HTML5 • CSS3 • Tailwind</p>
                 </div>
 
                 <!-- Skill Card 7: Node.js & Express -->
@@ -2360,14 +2359,14 @@
                             <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
                         </svg>
                     </div>
-                    <h3 class="font-bold text-base text-slate-900 dark:text-slate-100">Node.js & Express</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">REST APIs • Microservices</p>
+                    <h3 class="font-bold text-base text-cream dark:text-slate-100">Node.js & Express</h3>
+                    <p class="text-xs text-cream dark:text-slate-400 mt-1 font-medium">REST APIs • Microservices</p>
                 </div>
 
                 <!-- Skill Card 8: PostgreSQL / MySQL -->
                 <div class="skill-card min-card p-6 flex flex-col items-center text-center group" data-skill-cat="dev">
                     <div
-                        class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        class="w-12 h-12 rounded-xl bg-blue-500/10 text-cream dark:text-blue-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                             stroke-linejoin="round" viewBox="0 0 24 24">
                             <ellipse cx="12" cy="5" rx="9" ry="3" />
@@ -2375,8 +2374,8 @@
                             <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
                         </svg>
                     </div>
-                    <h3 class="font-bold text-base text-slate-900 dark:text-slate-100">PostgreSQL / MySQL</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">Relational DB • Schemas</p>
+                    <h3 class="font-bold text-base text-cream dark:text-slate-100">PostgreSQL / MySQL</h3>
+                    <p class="text-xs text-cream dark:text-slate-400 mt-1 font-medium">Relational DB • Schemas</p>
                 </div>
 
             </div>
@@ -2386,6 +2385,7 @@
 
     <!-- Hackathons Section -->
     <section id="hackathons" class="py-16 sm:py-24 relative bg-[#0C0C0C] text-white">
+<div class="editorial-index"><span>05 / THE CHALLENGES</span><span>RAJAVARDHAN — 2026</span></div>
         <div class="max-w-5xl mx-auto px-4">
             <h2
                 class="section-heading text-2xl sm:text-4xl font-extrabold text-center mb-12 text-white">
@@ -2407,7 +2407,7 @@
                             class="inline-block px-3 py-1 bg-cyan-500 text-black font-black text-[11px] uppercase rounded-md shadow-[2px_2px_0px_#155e75] mb-4">
                             National Level • Top 15 • RAG & LLMs
                         </span>
-                        <p class="text-sm text-cyan-200 leading-relaxed font-semibold">
+                        <p class="text-sm text-cream leading-relaxed font-semibold">
                             Ranked in the Top 15 nationally for building an advanced Retrieval-Augmented Generation
                             (RAG) system with Large Language Models (LLMs) for high-accuracy document intelligence and
                             vector retrieval.
@@ -2428,7 +2428,7 @@
                             class="inline-block px-3 py-1 bg-rose-500 text-white font-black text-[11px] uppercase rounded-md shadow-[2px_2px_0px_#881337] mb-4">
                             Participation Certificate
                         </span>
-                        <p class="text-sm text-rose-200 leading-relaxed font-semibold">
+                        <p class="text-sm text-cream leading-relaxed font-semibold">
                             Collaborated in a team to build tech solutions addressing real-world problem statements
                             using AI, web APIs, and rapid prototyping under strict time constraints.
                         </p>
@@ -2448,7 +2448,7 @@
                             class="inline-block px-3 py-1 bg-amber-500 text-black font-black text-[11px] uppercase rounded-md shadow-[2px_2px_0px_#78350f] mb-4">
                             College Hackathon
                         </span>
-                        <p class="text-sm text-amber-200 leading-relaxed font-semibold">
+                        <p class="text-sm text-cream leading-relaxed font-semibold">
                             Designed and showcased an innovative functional prototype focusing on intelligent automation
                             systems and real-time hardware interaction.
                         </p>
@@ -2468,7 +2468,7 @@
                             class="inline-block px-3 py-1 bg-purple-500 text-white font-black text-[11px] uppercase rounded-md shadow-[2px_2px_0px_#581c87] mb-4">
                             Robotics Event
                         </span>
-                        <p class="text-sm text-purple-200 leading-relaxed font-semibold">
+                        <p class="text-sm text-cream leading-relaxed font-semibold">
                             Participated in hands-on robotics challenges involving 4WD motor control, sensor
                             integration, and real-time obstacle avoidance testing.
                         </p>
@@ -2481,6 +2481,7 @@
 
     <!-- Certifications Section -->
     <section id="certifications" class="py-16 sm:py-24 relative bg-[#0C0C0C] text-white">
+<div class="editorial-index"><span>06 / THE CREDENTIALS</span><span>RAJAVARDHAN — 2026</span></div>
         <div class="max-w-5xl mx-auto px-4">
             <h2
                 class="section-heading text-2xl sm:text-4xl font-extrabold text-center mb-12 text-white">
@@ -2502,10 +2503,10 @@
                         <h3 class="text-xl font-black text-white mb-1">
                             Generative AI Certification
                         </h3>
-                        <p class="text-cyan-300 text-xs font-black uppercase tracking-wider mb-2">
+                        <p class="text-cream text-xs font-black uppercase tracking-wider mb-2">
                             Google Cloud • 2024</p>
                         <p
-                            class="text-xs sm:text-sm text-cyan-200 leading-relaxed font-semibold mb-3">
+                            class="text-xs sm:text-sm text-cream leading-relaxed font-semibold mb-3">
                             Completed comprehensive hands-on training covering prompt engineering, foundational models,
                             responsible AI deployment, and Google Cloud AI services.
                         </p>
@@ -2529,10 +2530,10 @@
                         <h3 class="text-xl font-black text-white mb-1">
                             Python Programming
                         </h3>
-                        <p class="text-amber-300 text-xs font-black uppercase tracking-wider mb-2">
+                        <p class="text-cream text-xs font-black uppercase tracking-wider mb-2">
                             CodeTantra • 2024</p>
                         <p
-                            class="text-xs sm:text-sm text-amber-200 leading-relaxed font-semibold mb-3">
+                            class="text-xs sm:text-sm text-cream leading-relaxed font-semibold mb-3">
                             Structured certification program mastering core Python programming, data structures,
                             algorithms, object-oriented concepts, and script automation.
                         </p>
@@ -2549,6 +2550,7 @@
 
     <!-- Contact Section -->
     <section id="contact" class="py-16 sm:py-24 relative bg-[#0C0C0C] text-white">
+<div class="editorial-index"><span>07 / LET’S CONNECT</span><span>RAJAVARDHAN — 2026</span></div>
         <div class="max-w-3xl mx-auto px-4">
             <h2
                 class="section-heading text-2xl sm:text-4xl font-extrabold text-center mb-12 text-white">
@@ -2561,7 +2563,7 @@
                 <div class="liquid-blob liquid-blob-2"></div>
 
                 <p
-                    class="text-center text-sm sm:text-lg text-slate-200 mb-8 font-semibold relative z-10">
+                    class="text-center text-sm sm:text-lg text-cream mb-8 font-semibold relative z-10">
                     Open to internships, AI/Robotics project collaborations, and exciting opportunities. Feel free to
                     reach out!
                 </p>
@@ -2570,7 +2572,7 @@
                 <form id="contactForm" class="space-y-6 relative z-10">
                     <div>
                         <label for="name"
-                            class="block text-xs font-black uppercase tracking-wider text-slate-300 mb-2">Your
+                            class="block text-xs font-black uppercase tracking-wider text-cream mb-2">Your
                             Name</label>
                         <input id="name" type="text" required placeholder="Enter your full name"
                             class="w-full px-5 py-3.5 rounded-2xl liquid-glass-input text-white focus:outline-none text-sm font-medium" />
@@ -2578,7 +2580,7 @@
 
                     <div>
                         <label for="email"
-                            class="block text-xs font-black uppercase tracking-wider text-slate-300 mb-2">Your
+                            class="block text-xs font-black uppercase tracking-wider text-cream mb-2">Your
                             Email</label>
                         <input id="email" type="email" required placeholder="name@example.com"
                             class="w-full px-5 py-3.5 rounded-2xl liquid-glass-input text-white focus:outline-none text-sm font-medium" />
@@ -2586,7 +2588,7 @@
 
                     <div>
                         <label for="message"
-                            class="block text-xs font-black uppercase tracking-wider text-slate-300 mb-2">Message</label>
+                            class="block text-xs font-black uppercase tracking-wider text-cream mb-2">Message</label>
                         <textarea id="message" rows="4" required placeholder="Tell me about your project or inquiry..."
                             class="w-full px-5 py-3.5 rounded-2xl liquid-glass-input text-white focus:outline-none text-sm resize-none font-medium"></textarea>
                     </div>
@@ -2606,7 +2608,7 @@
                 <div
                     class="mt-10 pt-8 border-t border-slate-800/80 flex flex-wrap items-center justify-center gap-4 text-xs font-bold relative z-10">
                     <button id="copyEmailBtn"
-                        class="px-5 py-2.5 rounded-full liquid-glass-input hover:border-sky-500 text-slate-200 transition-all flex items-center gap-2 font-bold shadow-sm">
+                        class="px-5 py-2.5 rounded-full liquid-glass-input hover:border-sky-500 text-cream transition-all flex items-center gap-2 font-bold shadow-sm">
                         ✉️ Copy Email: rajavardhan445@gmail.com
                     </button>
                 </div>
@@ -2617,18 +2619,18 @@
 
     <!-- Footer -->
     <footer
-        class="py-8 bg-[#0C0C0C] border-t border-white/10 text-center text-xs text-slate-400 font-semibold">
+        class="py-8 bg-[#0C0C0C] border-t border-white/10 text-center text-xs text-cream font-semibold">
         <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
             <p>© 2026 Raja Vardhan Perugu. All rights reserved.</p>
             <p class="flex items-center gap-1">
-                Built with <span class="text-rose-500">♥</span> for AI, Robotics & Code
+                Built with <span class="text-cream">♥</span> for AI, Robotics & Code
             </p>
         </div>
     </footer>
 
     <!-- Back to Top Floating Button -->
     <button id="backToTop" aria-label="Back to top"
-        class="fixed bottom-6 right-6 z-40 p-3.5 rounded-full bg-white dark:bg-slate-900/90 border border-sky-500/40 text-sky-600 dark:text-sky-400 opacity-0 pointer-events-none transition-all duration-300 hover:scale-125 shadow-xl shadow-sky-500/30">
+        class="fixed bottom-6 right-6 z-40 p-3.5 rounded-full bg-white dark:bg-slate-900/90 border border-sky-500/40 text-cream dark:text-sky-400 opacity-0 pointer-events-none transition-all duration-300 hover:scale-125 shadow-xl shadow-sky-500/30">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 10l7-7m0 0l7 7m-7-7v18" />
         </svg>
@@ -3081,23 +3083,8 @@
             const query = projectSearch ? projectSearch.value.toLowerCase().trim() : "";
             const activeCategory = document.querySelector(".filter-btn.active")?.dataset.category || "all";
 
-            projectCards.forEach(card => {
-                const cardCategory = card.dataset.category;
-                const cardTitle = card.dataset.title.toLowerCase();
+            updateProjectDeck(true);
 
-                const matchesCategory = activeCategory === "all" || cardCategory === activeCategory;
-                const matchesQuery = cardTitle.includes(query);
-
-                if (matchesCategory && matchesQuery) {
-                    card.style.display = "flex";
-                } else {
-                    card.style.display = "none";
-                }
-            });
-
-            if (window.ScrollTrigger) {
-                setTimeout(() => ScrollTrigger.refresh(), 50);
-            }
         }
 
         if (projectSearch) projectSearch.addEventListener("input", filterProjects);
@@ -3331,45 +3318,51 @@
         });
 
         // -------------------------------------------------------------------
-        // HORIZONTAL SCROLL TRIGGER PINNING FOR PROJECTS SECTION
-        // -------------------------------------------------------------------
-        if (window.gsap && window.ScrollTrigger) {
-            const projectsSection = document.getElementById("projects");
-            const projectsTrack = document.getElementById("projectsTrack");
-            const progressBar = document.getElementById("projectsProgressBar");
-
-            if (projectsSection && projectsTrack) {
-                function getScrollAmount() {
-                    const trackWidth = projectsTrack.scrollWidth;
-                    const parentWidth = projectsTrack.parentElement.clientWidth;
-                    return -(trackWidth - parentWidth);
-                }
-
-                gsap.to(projectsTrack, {
-                    x: getScrollAmount,
-                    ease: "none",
-                    scrollTrigger: {
-                        trigger: "#projects",
-                        start: "top top",
-                        end: () => "+=" + (projectsTrack.scrollWidth * 1.2),
-                        pin: true,
-                        scrub: 1,
-                        snap: {
-                            snapTo: 1 / Math.max(1, projectsTrack.querySelectorAll('.project-card').length - 1),
-                            duration: { min: 0.2, max: 0.4 },
-                            delay: 0.1,
-                            ease: "power1.inOut"
-                        },
-                        invalidateOnRefresh: true,
-                        onUpdate: (self) => {
-                            if (progressBar) {
-                                progressBar.style.width = `${Math.round(self.progress * 100)}%`;
-                            }
-                        }
-                    }
-                });
-            }
+        // Native sticky deck: exactly one visible project, no neighboring previews.
+        const deckSection = document.getElementById('projects');
+        const deckWrapper = document.getElementById('projectsPinnedWrapper');
+        const deckTrack = document.getElementById('projectsTrack');
+        const deckPrev = document.getElementById('projectPrev');
+        const deckNext = document.getElementById('projectNext');
+        const deckPosition = document.getElementById('projectPosition');
+        const deckProgress = document.getElementById('projectsProgressBar');
+        const deckEmpty = document.createElement('p');
+        deckEmpty.textContent = 'No matching projects. Try another search.';
+        deckTrack.append(deckEmpty);
+        let deckMatches = [], deckIndex = -1, deckStep = 1;
+        function showProject(index) {
+            index = Math.max(0, Math.min(deckMatches.length - 1, index));
+            if (index === deckIndex) return;
+            deckIndex = index;
+            projectCards.forEach(card => {card.hidden = card !== deckMatches[index];});
+            deckEmpty.hidden = deckMatches.length > 0;
+            deckPosition.textContent = deckMatches.length ? `${String(index+1).padStart(2,'0')} / ${String(deckMatches.length).padStart(2,'0')}` : '00 / 00';
+            deckPrev.disabled = index <= 0;
+            deckNext.disabled = index >= deckMatches.length - 1;
+            deckProgress.style.width = `${deckMatches.length ? (index+1)/deckMatches.length*100 : 0}%`;
         }
+        function deckTop(){return deckSection.getBoundingClientRect().top + window.scrollY;}
+        function syncDeck(){showProject(Math.round((window.scrollY-deckTop())/deckStep));}
+        function updateProjectDeck(reset=false){
+            const query = projectSearch.value.toLowerCase().trim();
+            const category = document.querySelector('.filter-btn.active')?.dataset.category || 'all';
+            const inside = deckSection.getBoundingClientRect().top <= 0 && deckSection.getBoundingClientRect().bottom > 0;
+            deckMatches = [...projectCards].filter(card => (category==='all'||card.dataset.category===category)&&card.dataset.title.toLowerCase().includes(query));
+            deckIndex=-1;
+            showProject(0);
+            deckStep=Math.max(320,Math.round(window.innerHeight*.7));
+            deckSection.style.height = `${deckWrapper.offsetHeight + Math.max(0,deckMatches.length-1)*deckStep}px`;
+            if(reset && inside) window.scrollTo({top:deckTop(),behavior:'instant'});
+            syncDeck();
+            if(window.ScrollTrigger) ScrollTrigger.refresh();
+        }
+        function moveDeck(delta){window.scrollTo({top:deckTop()+Math.max(0,Math.min(deckMatches.length-1,deckIndex+delta))*deckStep,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
+        deckPrev.addEventListener('click',()=>moveDeck(-1));
+        deckNext.addEventListener('click',()=>moveDeck(1));
+        window.addEventListener('scroll',syncDeck,{passive:true});
+        window.addEventListener('resize',()=>updateProjectDeck());
+        window.addEventListener('load',()=>updateProjectDeck());
+        updateProjectDeck();
     </script>
 </body>
 
