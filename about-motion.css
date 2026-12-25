@@ -1,0 +1,237 @@
+/* Shared Pinned Hero-to-About Transition Stage */
+.hero-about-stage {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: clip;
+    background-color: transparent;
+    z-index: 2;
+}
+
+.hero-about-stage.is-pinned-stage #home {
+    position: relative;
+    z-index: auto;
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+.hero-about-stage.is-pinned-stage #about {
+    position: absolute;
+    inset: 0;
+    z-index: 15;
+    min-height: 100vh;
+    min-height: 100dvh;
+    border-top: none !important;
+}
+
+.hero-about-stage.is-static-stage #about {
+    position: relative;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+/* Hero geometric anchor matching original portrait bounds */
+#heroPortraitAnchor {
+    aspect-ratio: 1159 / 1358;
+    height: 100%;
+    max-width: 100%;
+}
+
+/* Single shared portrait layer above #about background (z-15) and below #home header/footer (z-30) */
+.stage-portrait-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 20;
+    pointer-events: none;
+    perspective: 1800px;
+    transform-style: preserve-3d;
+}
+
+.stage-portrait-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform-origin: 50% 50%;
+    transform-style: preserve-3d;
+    backface-visibility: visible;
+    will-change: transform;
+}
+
+/* About Me Layout */
+.about-layout {
+    width: min(100%, 1240px);
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(28px, 5vw, 88px);
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    margin: auto;
+}
+
+#about-portrait {
+    position: relative;
+    width: min(100%, 440px);
+    max-height: 68vh;
+    max-height: 68dvh;
+    aspect-ratio: 1159 / 1358;
+    align-self: center;
+    justify-self: center;
+}
+
+#about-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: contrast(1.05) brightness(1.02) drop-shadow(0 20px 50px rgba(0, 0, 0, 0.45));
+}
+
+#about .about-biography > div:first-child {
+    align-items: flex-start;
+}
+
+#about .about-biography h2 {
+    font-size: clamp(2.85rem, 5.8vw, 5.6rem) !important;
+    line-height: 0.96 !important;
+    letter-spacing: -0.05em !important;
+    text-align: left !important;
+}
+
+/* Masked Heading Reveal */
+.about-mask-line {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: bottom;
+    padding-bottom: 0.08em;
+    margin-bottom: -0.08em;
+}
+
+.about-mask-inner {
+    display: inline-block;
+    will-change: transform, opacity;
+}
+
+#about #charRevealParagraph {
+    text-align: left;
+    line-height: 1.7;
+}
+
+#about .about-biography .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+}
+
+.about-stat-card {
+    transition: border-color 0.25s ease;
+    will-change: transform, opacity;
+}
+
+.about-stat-card:hover {
+    border-color: var(--paper) !important;
+}
+
+.about-bio-reveal,
+.about-cta-wrap {
+    will-change: transform, opacity;
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+    .about-layout {
+        grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+        gap: clamp(20px, 4vw, 44px);
+    }
+
+    #about-portrait {
+        width: min(100%, 320px);
+        max-height: 58vh;
+        max-height: 58dvh;
+    }
+
+    #about .about-biography h2 {
+        font-size: clamp(2.4rem, 5.8vw, 3.8rem) !important;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    #heroAboutStage.is-pinned-stage #about {
+        padding-top: 62px !important;
+        padding-bottom: 24px !important;
+    }
+
+    #about .editorial-index {
+        top: 18px;
+        padding-bottom: 10px;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        align-content: center;
+    }
+
+    #about-portrait {
+        width: min(42vw, 185px);
+        max-height: 30vh;
+        max-height: 30dvh;
+        margin: 0 auto;
+    }
+
+    #about .about-biography {
+        gap: 14px !important;
+    }
+
+    #about .about-biography > div:first-child {
+        gap: 12px !important;
+    }
+
+    #about .about-biography h2 {
+        font-size: clamp(2rem, 8.8vw, 2.75rem) !important;
+    }
+
+    #about #charRevealParagraph {
+        font-size: 0.86rem !important;
+        line-height: 1.5 !important;
+    }
+
+    #about .about-stat-card {
+        padding: 0.65rem 0.55rem !important;
+    }
+}
+
+/* Short-height viewports */
+@media (max-height: 680px) and (min-width: 768px) {
+    #heroAboutStage.is-pinned-stage #about {
+        padding-top: 72px !important;
+        padding-bottom: 28px !important;
+    }
+
+    #about-portrait {
+        max-height: 60vh;
+        max-height: 60dvh;
+    }
+
+    #about .about-biography {
+        gap: 16px !important;
+    }
+
+    #about .about-biography > div:first-child {
+        gap: 14px !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-about-stage #about {
+        position: relative !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+    }
+
+    .stage-portrait-img {
+        transform: none !important;
+    }
+}
