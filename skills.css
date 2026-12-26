@@ -1,0 +1,11 @@
+body{height:1639svh}
+nav{gap:1.6vw;left:46%}
+@media(max-width:1130px){nav{left:42%;gap:1.2vw;font-size:10px}}
+@media(max-width:920px){nav{left:47%;font-size:9px}}
+@media(max-width:580px){#homeLink,#storyLink{display:none}nav{left:45%;gap:2vw}}
+@media(max-width:370px){.actions .contact{font-size:8px}nav{font-size:8px;gap:1.3vw}}
+@media(max-width:420px){#skillLayout{width:92%}#choices button{font-size:12px}#choices small{font-size:10px}}
+#skills{position:absolute;inset:0;display:grid;place-items:center;visibility:hidden;background:radial-gradient(ellipse at var(--lit-x,24%) var(--lit-y,55%),#0b47724d,transparent 53%),linear-gradient(115deg,#041933,#020a19 62%,#020918)}
+#skills:before,#skills:after{content:"";position:absolute;inset:0;pointer-events:none}
+#skills:before{background:radial-gradient(#79dfff45 .9px,transparent 1.2px) 0 0/26px 26px;mask-image:linear-gradient(100deg,#000,transparent 62%);animation:driftField 22s linear infinite}
+#skills iframe{position:relative;border:0;width:100%;height:74svh}

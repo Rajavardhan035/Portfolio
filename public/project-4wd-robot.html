@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4WD Home Assistant Robot | Rajavardhan Perugu</title><link rel="stylesheet" href="study.css">
+<body class="case" data-project="0"><main>
+<header><a href="./#4wd-robot">← Back to projects</a><a class="repo" target="_blank" rel="noopener" href="https://github.com/Rajavardhan035/4WD-ROBO-HOME-ASSISTANT">View repository ↗</a></header>
+<div class="lead"><div><small>Project 01 / Robotics</small>
+<h1>4WD Home <strong>Assistant Robot</strong></h1><p>I wanted the rover to make a simple decision as it moves. Can it keep going straight, or does it need to turn? I connected a distance sensor to a four-wheel chassis so the robot can respond to a wall in its path.</p><div class="tags"><code>Raspberry Pi 4</code><code>Python</code><code>RPi.GPIO</code><code>HC-SR04</code><code>L298N</code></div></div>
+<canvas id="machine" aria-label="4WD Home Assistant Robot animation"></canvas></div>
+<div class="process"><h2>How it works</h2><div>
+<article><b>01</b><div><h3>Measure the gap</h3><p>The HC-SR04 sends out an ultrasonic pulse. The time it takes the echo to return tells the Raspberry Pi how far away the obstacle is.</p></div></article>
+<article><b>02</b><div><h3>Choose a direction</h3><p>A Python loop checks the forward clearance repeatedly. When the path narrows, the controller changes the drive signal to steer away.</p></div></article>
+<article><b>03</b><div><h3>Drive the wheels</h3><p>The Pi sends GPIO signals to an L298N motor driver. Pulse-width modulation varies the power delivered to the motors, letting the chassis turn in an arc.</p></div></article>
+</div></div><footer><a href="./#4wd-robot">← Back to projects</a><a href="project-rag-system.html">Hybrid RAG Search Engine (Offline AI) →</a></footer></main>
+<script src="scenes.js"></script><script src="projects.js"></script><script src="detail.js"></script></body></html>

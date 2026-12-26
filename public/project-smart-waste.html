@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Waste Routing | Rajavardhan Perugu</title><link rel="stylesheet" href="study.css">
+<body class="case" data-project="3"><main>
+<header><a href="./#smart-waste">← Back to projects</a><a class="repo" target="_blank" rel="noopener" href="https://github.com/Rajavardhan035/Smart-waste-management">View repository ↗</a></header>
+<div class="lead"><div><small>Project 04 / Smart cities</small>
+<h1>Smart Waste <strong>Routing</strong></h1><p>A fixed collection schedule can send a truck to a nearly empty bin while another one is close to overflowing. I built a simulation that uses fill levels across city zones to decide which stops need attention.</p><div class="tags"><code>Python</code><code>Flask</code><code>IoT simulation</code><code>Route optimization</code></div></div>
+<canvas id="machine" aria-label="Smart Waste Routing animation"></canvas></div>
+<div class="process"><h2>How it works</h2><div>
+<article><b>01</b><div><h3>Simulate the sensors</h3><p>Virtual ultrasonic sensors report the changing fill level of each bin. This lets me model different collection needs without installing hardware across a city.</p></div></article>
+<article><b>02</b><div><h3>Identify priority stops</h3><p>A Python backend built with Flask processes the readings and flags bins at risk of overflowing. These locations become stops for the collection truck.</p></div></article>
+<article><b>03</b><div><h3>Recalculate the route</h3><p>The routing engine uses the selected locations to find a shorter collection path. As the readings change, the engine can update the route.</p></div></article>
+</div></div><footer><a href="project-ai-assistant.html">← Desktop Voice Assistant</a><a href="project-restaurant-finder.html">Restaurant Finder →</a></footer></main>
+<script src="scenes.js"></script><script src="projects.js"></script><script src="detail.js"></script></body></html>

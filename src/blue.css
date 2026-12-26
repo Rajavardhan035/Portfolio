@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{overflow:hidden;background:#020b1b;color:#edf8ff}
+#root section{background:radial-gradient(ellipse 40% 60% at var(--x,50%) var(--y,45%),#086ac23d,transparent),radial-gradient(ellipse at 45% 48%,#0a274b,transparent 72%);color:inherit;min-height:0;padding-top:9vh;--pill:clamp(48px,14vh,134px)}
+#root header,#root h1+* ,#root section>.grid>div+div>div:last-child,#root button img+span+span,#root button>span:nth-child(2)>span:nth-child(2)>span{display:none}
+#root button[aria-label^=Add]{background:linear-gradient(120deg,#10365c,#06172e);box-shadow:inset 0 0 0 1px #449bd56b;color:white;transition:box-shadow .3s,background .3s}
+#root button[aria-label^=Add]:is(:hover,:focus-visible){box-shadow:inset 0 0 0 1px #79ddff,0 0 20px #138dff55;background:#0e4276}
+#root button>span:nth-child(2)>span:first-child{font-size:clamp(16px,3.3vh,30px)}
+#root button>span:nth-child(2)>span:nth-child(2),#root p{color:#a4c8ea;font-size:clamp(12px,2.1vh,17px)}
+#root h1{font-weight:750;font-size:min(6vw,10vh)}
+#root h1 span span{background-image:linear-gradient(100deg,#52aaff,#9df3ff,#3e8eff,#52aaff);color:#79d5ff}
+#root section>.grid{padding:0 6vw 2vh}
+#root section>.grid>div+div{align-self:center}
+#root section>.grid>div+div>div:first-child{display:block}
+#root .w-max{padding-block:1.25vh}
+#root section>.pointer-events-none>span{background:#70d6ff;color:#031328}
+aside{position:absolute;top:1vh;left:6%;right:6%;display:flex;justify-content:space-between;align-items:center;font:600 12px monospace;letter-spacing:.13em;color:#85d7ff}
+aside button,dialog button,dialog input{border:1px solid #337bb7;padding:9px 16px;background:#071d3a;border-radius:24px;color:white}
+dialog{margin:auto;background:#06162e;border:1px solid #3171ae;border-radius:22px;padding:20px;width:min(92%,540px);color:white;max-height:86vh}
+dialog::backdrop{background:#010918cc}
+dialog form,dialog div{display:flex;gap:8px;flex-wrap:wrap}
+dialog div{margin-top:18px}dialog input{flex:1;min-width:0}dialog button:hover,aside button:hover{background:#124583}
+@media(max-width:1023px){#root section>.grid>div+div{display:none}#root h1{font-size:min(12vw,10vh)}}
+@media(max-height:450px){#root h1>span{display:inline-block;margin-right:.25em}#root section{padding-top:14vh;--pill:16vh}aside button{padding:4px 9px}}
