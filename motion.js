@@ -140,7 +140,12 @@ const folded=ep-Math.max(0,Math.min(4,ep-1))
 drawExtra(folded,reduce,mx,my)
 if(ep>.3&&ep<5.7)drawEvents(Math.max(0,Math.min(4,ep-1)),reduce)
 const next=folded>.5?5+Math.round(folded):progress>lastProject+.5?5:progress>4.9?4:progress>2.5?3:progress>1.6?2:progress>.75?1:0
-if(phase!==next){phase=next;links.forEach((link,i)=>i===phase&&phase!==8?link.setAttribute('aria-current','location'):link?.removeAttribute('aria-current'));active();$('footer label').textContent=['Scroll to explore','About me','Career journey','Next milestone','Next project','Hackathons & events','Certificates','Get in touch','Back to top'][phase];$('i').textContent= '↓'}
+if(phase!==next){phase=next;links.forEach((link,i)=>{
+ if(!link)return
+ if(i===phase&&phase!==8)link.setAttribute('aria-current','location')
+ else link.removeAttribute('aria-current')
+})
+active();$('footer label').textContent=['Scroll to explore','About me','Career journey','Next milestone','Next project','Hackathons & events','Certificates','Get in touch','Back to top'][phase];$('i').textContent= '↓'}
 if(phase>=3){
  const label=progress<4.05?'Next milestone':progress<4.9?'Explore projects':progress<lastProject-.5?'Next project':['Explore skills','Hackathons & events',eventIndex<4?'Next event':'Certificates','Get in touch','Back to top'][phase-4]
  if($('footer label').textContent!==label)$('footer label').textContent=label
