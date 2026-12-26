@@ -34,13 +34,17 @@ wave.width=w*ratio;wave.height=h*ratio;ctx.setTransform(ratio,0,0,ratio,0,0)
 resize();addEventListener('resize',resize)
 const curve=x=>ease(Math.max(0,Math.min(1,x)))
 let phase=0
-const links=[...document.querySelectorAll('nav a')], nav=$('nav')
+const nav=$('nav')
+// Keep the unlisted Story phase between Home and About.
+const links=[...nav.querySelectorAll('a')]
+links.splice(1,0,null)
 function active(){
  const link=links[phase]
  if(phase===8||!link||!nav.clientWidth)return
  if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft=link.offsetLeft+(link.offsetWidth-nav.clientWidth)/2
 }
 for(const [index,link] of links.entries()){
+ if(!link)continue
  if(index<8)link.onclick=e=>{e.preventDefault();go(index>=5?skillsStop+index-5+(index===7?4:0):index===4?5.4:index)}
 }
 addEventListener('resize',active)
@@ -136,7 +140,7 @@ const folded=ep-Math.max(0,Math.min(4,ep-1))
 drawExtra(folded,reduce,mx,my)
 if(ep>.3&&ep<5.7)drawEvents(Math.max(0,Math.min(4,ep-1)),reduce)
 const next=folded>.5?5+Math.round(folded):progress>lastProject+.5?5:progress>4.9?4:progress>2.5?3:progress>1.6?2:progress>.75?1:0
-if(phase!==next){phase=next;links.forEach((link,i)=>i===phase&&phase!==8?link.setAttribute('aria-current','location'):link.removeAttribute('aria-current'));active();$('footer label').textContent=['Scroll to explore','About me','Career journey','Next milestone','Next project','Hackathons & events','Certificates','Get in touch','Back to top'][phase];$('i').textContent= '↓'}
+if(phase!==next){phase=next;links.forEach((link,i)=>i===phase&&phase!==8?link.setAttribute('aria-current','location'):link?.removeAttribute('aria-current'));active();$('footer label').textContent=['Scroll to explore','About me','Career journey','Next milestone','Next project','Hackathons & events','Certificates','Get in touch','Back to top'][phase];$('i').textContent= '↓'}
 if(phase>=3){
  const label=progress<4.05?'Next milestone':progress<4.9?'Explore projects':progress<lastProject-.5?'Next project':['Explore skills','Hackathons & events',eventIndex<4?'Next event':'Certificates','Get in touch','Back to top'][phase-4]
  if($('footer label').textContent!==label)$('footer label').textContent=label
